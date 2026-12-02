@@ -1,4 +1,4 @@
-# AI Customer Support Agent (RAG)
+# AI Email Response System (RAG)
 
 ## Overview
 
